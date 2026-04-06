@@ -1,0 +1,19 @@
+{
+ "name": "event-management-system",
+ "version": "1.0.0",
+ "description": "Node.js learning labs - Modules & Package Management",
+ "main": "Lab2_UsingModules.js",
+ "type": "commonjs",
+ "scripts": {
+  "start": "node Lab2_UsingModules.js",
+  "dev": "node Lab2_UsingModules.js",
+  "lab2": "node Lab2_UsingModules.js",
+  "lab2-modern": "node Lab2_Modern.mjs"
+ },
+ "keywords": ["nodejs", "modules", "npm", "learning"],
+ "author": "Student",
+ "license": "ISC",
+ "dependencies": {
+  "dotenv": "^16.0.3"
+ }
+}
